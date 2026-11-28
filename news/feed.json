@@ -1,0 +1,60 @@
+{
+  "articles": [
+    {
+      "id": "launcher-2026-11-6",
+      "category": "launcher",
+      "date": "2026-11-28",
+      "image": "launcher-2026-11-6.jpg",
+      "ru": {
+        "title": "Лаунчер 2026.11.6",
+        "markdown": "Лаунчер снова запускается сам после обновления.\n\n## Обновление и окна\n- Исправили путь установки с пробелами. Установщик восстанавливает правильный путь, если предыдущая версия передала его обрезанным.\n- Выбор скина, значка и папки открывается в системных окнах Windows. Ошибки лаунчера тоже используют системное окно.\n\n## Новости\n- Карточки открываются по клику в любом месте. Заголовок, дата и начало новости лежат поверх размытой обложки.\n- Поиск теперь первым в строке. В меню «Фильтры» есть категории и сортировка по дате или релевантности.\n- Кнопка «Назад» остаётся на экране при прокрутке. У текста появились отступы между абзацами и пунктами списка.\n- Если в опубликованной ленте ничего нет, лаунчер пишет «Новостей пока нет».\n\n## Быстрая игра\n- Для сервера используется его значок. Для мира используется пользовательская обложка или последний снимок.\n- Когда обложки нет, виден стандартный значок из игры."
+      },
+      "en": {
+        "title": "Launcher 2026.11.6",
+        "markdown": "The launcher restarts automatically after an update again.\n\n## Updates and dialogs\n- Fixed installation paths that contain spaces. Setup recovers the correct folder if an older launcher sent a shortened path.\n- Skin, icon, and folder selection use Windows dialogs. Launcher errors also open in a system dialog.\n\n## News\n- Click anywhere on a card to open it. The title, date, and excerpt sit over the blurred cover.\n- Search comes first. The Filters menu groups categories and sorting by date or relevance.\n- Back stays on screen as you scroll. Article paragraphs and lists have more spacing.\n- An empty published feed displays “No news yet”.\n\n## Quick Play\n- Servers show their own icons. Worlds use a custom cover or their latest screenshot.\n- When a cover is missing, Quick Play uses the default icon from the game."
+      }
+    },
+    {
+      "id": "snapshot-8-placement-water",
+      "category": "game",
+      "date": "2026-11-28",
+      "image": "snapshot-8-placement-water.jpg",
+      "ru": {
+        "title": "Снапшот 8 · Блоки и вода",
+        "markdown": "При замене травы или тонкого снега теперь разлетаются частицы, как при ломании.\n\n## Блоки и падение\n- Блоки нельзя ставить внутрь живого моба или другого игрока. Проверяются форма блока и обе части двери или кровати.\n- Пыль на твёрдой поверхности и брызги появляются в точке падения. Их получают и игроки рядом на сервере.\n- В обычной графике брызги и круги на воде рисуются пикселями. С шейдерами брызги выглядят как полупрозрачные капли, а волна по воде сохранила прежнюю форму.\n\n## Миры и графика\n- В новых мирах, созданных в творческом режиме или с читами, достижения не выдаются. Смена режима и открытие мира по сети этого не меняют.\n- Vulkan с включённым VSync синхронизирует кадры с обновлением экрана. Камера больше не заставляет пересортировывать прозрачные секции при движении без поворота, а сцена без видимой воды обходится без копий для её отражений.\n- Выбор папок аудиоресурсов и критические ошибки используют системные окна Windows."
+      },
+      "en": {
+        "title": "Snapshot 8 · Blocks and water",
+        "markdown": "Replacing grass or a thin snow layer now plays the usual break particles.\n\n## Placing blocks and landing\n- Blocks cannot overlap a living mob or another player. Placement checks the actual shape, including both halves of a door or bed.\n- Dust on solid ground and splashes in water start at the impact point. Nearby players also receive these effects in multiplayer.\n- Standard graphics use pixel-art splashes and ripples. Shaders use translucent droplets and keep the existing water wave.\n\n## Worlds and graphics\n- New worlds created in Creative mode or with cheats enabled do not award advancements. Changing the mode or opening the world to multiplayer preserves that rule.\n- Vulkan VSync now paces presentation to the display refresh. Straight camera movement reuses transparent section ordering. Scenes without visible water skip the copies used for water reflections.\n- Audio folder selection and fatal errors use Windows dialogs."
+      }
+    },
+    {
+      "id": "snapshot-8",
+      "category": "game",
+      "date": "2026-11-28",
+      "image": "snapshot-8.jpg",
+      "ru": {
+        "title": "Обновление снапшота 8",
+        "markdown": "- Кровати обновили внешне. При установке изголовье направлено дальше от игрока, а если убрать опору, обе половины рассыпаются с частицами.\n- Значки кроватей и сундуков используют модели из игры. Красная кровать теперь обозначает вкладку украшений в творческом режиме.\n- Брошенное яйцо наносит полсердца урона игроку без брони или мобу. Броня полностью гасит попадание по игроку.\n- Алмазная броня лучше держит сильные удары. «Защита» дополнительно снижает урон.\n- Золотое яблоко получило новый рисунок. Зачарованное видно по переливу.\n- Прозрачные поверхности реже пересортировываются при движении камеры. Это убирает часть лишней работы при отрисовке кадра."
+      },
+      "en": {
+        "title": "Snapshot 8 update",
+        "markdown": "- Beds have a revised look. The pillow goes on the far side when you place a bed, and both halves break with particles when their support is removed.\n- Bed and chest icons use the in-game models. The red bed now marks the Decorations tab in Creative mode.\n- A thrown egg deals half a heart to an unarmored player or a mob. Players wearing armor take no damage from it.\n- Diamond armor holds up better against heavy hits. Protection enchantments further reduce damage.\n- The golden apple has a new look, and its enchanted variant has a glint.\n- Transparent surfaces are sorted less often as the camera moves, reducing unnecessary work during rendering."
+      }
+    },
+    {
+      "id": "launcher-2026-11-5",
+      "category": "launcher",
+      "date": "2026-11-28",
+      "image": "launcher-2026-11-5.jpg",
+      "ru": {
+        "title": "Лаунчер 2026.11.5",
+        "markdown": "Во вкладке Новости теперь выходят записи об игре, лаунчере и Mossland. Можно отфильтровать записи по категории, найти их поиском и читать внутри лаунчера.\n\nЛента обновляется сама, пока открыт лаунчер. Для новых записей скачивать новую версию лаунчера не нужно.\n\nВ настройках лаунчера появился выбор языка. Русский и английский можно выбрать вручную или оставить язык системы. Новости тоже переключаются."
+      },
+      "en": {
+        "title": "Launcher 2026.11.5",
+        "markdown": "The News tab now carries posts about the game, the launcher, and Mossland. Filter by category, search for a post, and read it inside the launcher.\n\nThe feed refreshes while the launcher is open. New posts arrive without a launcher update.\n\nYou can choose Russian or English in the launcher settings, or leave the language set to your system default. The news feed follows the same setting."
+      }
+    }
+  ]
+}
