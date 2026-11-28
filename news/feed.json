@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "launcher-2026-11-7",
+      "category": "launcher",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-28T21:29:03Z",
+      "image": "launcher-2026-11-6.jpg",
+      "ru": {
+        "title": "Лаунчер 2026.11.7",
+        "markdown": "Выбор PNG для скина и значка установки снова открывает системный проводник.\n\n- Поле поиска получило обводку. Подсказка больше не накладывается на курсор, а введённый текст начинается там же, где подсказка.\n- У пунктов фильтра единый размер текста и пиксельные значки. Активный фильтр отмечен справа.\n- «Сначала старые» и «Сначала новые» учитывают время публикации внутри одного дня.\n- На карточке дата теперь слева вверху, стрелка чуть крупнее, а заголовок компактнее."
+      },
+      "en": {
+        "title": "Launcher 2026.11.7",
+        "markdown": "Choosing a PNG for a skin or installation icon opens the Windows file picker again.\n\n- The search field has a visible border. The placeholder no longer overlaps the caret, and typed text starts at the same position.\n- Filter options use a consistent text size and pixel icons. The selected option has a check mark on the right.\n- Oldest first and Newest first both use the publication time for articles posted on the same day.\n- Card dates moved to the upper left, the arrows are a little larger, and titles are slightly smaller."
+      }
+    },
+    {
+      "id": "snapshot-8-vulkan-vsync",
+      "category": "game",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-28T21:29:02Z",
+      "image": "snapshot-8-placement-water.jpg",
+      "ru": {
+        "title": "Снапшот 8 · Плавность Vulkan",
+        "markdown": "В Vulkan с включённым VSync кадр передаётся на показ сразу после отправки на GPU. Игра ждёт свободное изображение до расчёта движения и камеры, чтобы время между кадрами было ровнее.\n\n- Без VSync Vulkan использует прежний режим вывода.\n- Диалог выбора папки аудиоресурсов и окно критической ошибки открываются средствами Windows."
+      },
+      "en": {
+        "title": "Snapshot 8 · Vulkan frame pacing",
+        "markdown": "With VSync enabled, Vulkan submits each frame for presentation as soon as it is queued on the GPU. The game waits for a swapchain image before updating movement and the camera so frame intervals are more consistent.\n\n- Vulkan with VSync off keeps its previous presentation path.\n- The audio resource folder picker and fatal error dialog use Windows system dialogs."
+      }
+    },
+    {
       "id": "launcher-2026-11-6",
       "category": "launcher",
       "date": "2026-11-28",
@@ -12,7 +42,8 @@
       "en": {
         "title": "Launcher 2026.11.6",
         "markdown": "The launcher restarts automatically after an update again.\n\n## Updates and dialogs\n- Fixed installation paths that contain spaces. Setup recovers the correct folder if an older launcher sent a shortened path.\n- Skin, icon, and folder selection use Windows dialogs. Launcher errors also open in a system dialog.\n\n## News\n- Click anywhere on a card to open it. The title, date, and excerpt sit over the blurred cover.\n- Search comes first. The Filters menu groups categories and sorting by date or relevance.\n- Back stays on screen as you scroll. Article paragraphs and lists have more spacing.\n- An empty published feed displays “No news yet”.\n\n## Quick Play\n- Servers show their own icons. Worlds use a custom cover or their latest screenshot.\n- When a cover is missing, Quick Play uses the default icon from the game."
-      }
+      },
+      "publishedAt": "2026-11-28T20:41:04Z"
     },
     {
       "id": "snapshot-8-placement-water",
@@ -26,21 +57,8 @@
       "en": {
         "title": "Snapshot 8 · Blocks and water",
         "markdown": "Replacing grass or a thin snow layer now plays the usual break particles.\n\n## Placing blocks and landing\n- Blocks cannot overlap a living mob or another player. Placement checks the actual shape, including both halves of a door or bed.\n- Dust on solid ground and splashes in water start at the impact point. Nearby players also receive these effects in multiplayer.\n- Standard graphics use pixel-art splashes and ripples. Shaders use translucent droplets and keep the existing water wave.\n\n## Worlds and graphics\n- New worlds created in Creative mode or with cheats enabled do not award advancements. Changing the mode or opening the world to multiplayer preserves that rule.\n- Vulkan VSync now paces presentation to the display refresh. Straight camera movement reuses transparent section ordering. Scenes without visible water skip the copies used for water reflections.\n- Audio folder selection and fatal errors use Windows dialogs."
-      }
-    },
-    {
-      "id": "snapshot-8",
-      "category": "game",
-      "date": "2026-11-28",
-      "image": "snapshot-8.jpg",
-      "ru": {
-        "title": "Обновление снапшота 8",
-        "markdown": "- Кровати обновили внешне. При установке изголовье направлено дальше от игрока, а если убрать опору, обе половины рассыпаются с частицами.\n- Значки кроватей и сундуков используют модели из игры. Красная кровать теперь обозначает вкладку украшений в творческом режиме.\n- Брошенное яйцо наносит полсердца урона игроку без брони или мобу. Броня полностью гасит попадание по игроку.\n- Алмазная броня лучше держит сильные удары. «Защита» дополнительно снижает урон.\n- Золотое яблоко получило новый рисунок. Зачарованное видно по переливу.\n- Прозрачные поверхности реже пересортировываются при движении камеры. Это убирает часть лишней работы при отрисовке кадра."
       },
-      "en": {
-        "title": "Snapshot 8 update",
-        "markdown": "- Beds have a revised look. The pillow goes on the far side when you place a bed, and both halves break with particles when their support is removed.\n- Bed and chest icons use the in-game models. The red bed now marks the Decorations tab in Creative mode.\n- A thrown egg deals half a heart to an unarmored player or a mob. Players wearing armor take no damage from it.\n- Diamond armor holds up better against heavy hits. Protection enchantments further reduce damage.\n- The golden apple has a new look, and its enchanted variant has a glint.\n- Transparent surfaces are sorted less often as the camera moves, reducing unnecessary work during rendering."
-      }
+      "publishedAt": "2026-11-28T20:41:03Z"
     },
     {
       "id": "launcher-2026-11-5",
@@ -54,7 +72,23 @@
       "en": {
         "title": "Launcher 2026.11.5",
         "markdown": "The News tab now carries posts about the game, the launcher, and Mossland. Filter by category, search for a post, and read it inside the launcher.\n\nThe feed refreshes while the launcher is open. New posts arrive without a launcher update.\n\nYou can choose Russian or English in the launcher settings, or leave the language set to your system default. The news feed follows the same setting."
-      }
+      },
+      "publishedAt": "2026-11-28T19:28:00Z"
+    },
+    {
+      "id": "snapshot-8",
+      "category": "game",
+      "date": "2026-11-28",
+      "image": "snapshot-8.jpg",
+      "ru": {
+        "title": "Обновление снапшота 8",
+        "markdown": "- Кровати обновили внешне. При установке изголовье направлено дальше от игрока, а если убрать опору, обе половины рассыпаются с частицами.\n- Значки кроватей и сундуков используют модели из игры. Красная кровать теперь обозначает вкладку украшений в творческом режиме.\n- Брошенное яйцо наносит полсердца урона игроку без брони или мобу. Броня полностью гасит попадание по игроку.\n- Алмазная броня лучше держит сильные удары. «Защита» дополнительно снижает урон.\n- Золотое яблоко получило новый рисунок. Зачарованное видно по переливу.\n- Прозрачные поверхности реже пересортировываются при движении камеры. Это убирает часть лишней работы при отрисовке кадра."
+      },
+      "en": {
+        "title": "Snapshot 8 update",
+        "markdown": "- Beds have a revised look. The pillow goes on the far side when you place a bed, and both halves break with particles when their support is removed.\n- Bed and chest icons use the in-game models. The red bed now marks the Decorations tab in Creative mode.\n- A thrown egg deals half a heart to an unarmored player or a mob. Players wearing armor take no damage from it.\n- Diamond armor holds up better against heavy hits. Protection enchantments further reduce damage.\n- The golden apple has a new look, and its enchanted variant has a glint.\n- Transparent surfaces are sorted less often as the camera moves, reducing unnecessary work during rendering."
+      },
+      "publishedAt": "2026-11-28T19:25:10Z"
     }
   ]
 }
