@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "id": "launcher-2026-11-8",
+      "category": "launcher",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-28T21:56:09Z",
+      "image": "launcher-2026-11-6.jpg",
+      "ru": {
+        "title": "Лаунчер 2026.11.8",
+        "markdown": "Исправлено зависание на надписи «Запуск установки…». Лаунчер ждёт подтверждения от процесса обновления. Если его запустить не удалось, в окне появляется сообщение об ошибке и кнопка для открытия папки со скачанным установщиком.\n\nПри переходе с 2026.11.6 запустите установщик 2026.11.8 поверх текущей версии. Старая версия не может передать управление установщику из-за ошибки в её сборке."
+      },
+      "en": {
+        "title": "Launcher 2026.11.8",
+        "markdown": "Fixed the update getting stuck on “Starting installation…”. The launcher waits for the update process to confirm it has started. If it fails to start, the launcher shows an error and lets you open the folder with the downloaded installer.\n\nIf you’re on 2026.11.6, run the 2026.11.8 installer over your current installation. A packaging error in 2026.11.6 prevents its updater from starting the installer."
+      }
+    },
+    {
       "id": "launcher-2026-11-7",
       "category": "launcher",
       "date": "2026-11-29",
