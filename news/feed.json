@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "id": "snapshot-8-compass-and-gameplay",
+      "category": "game",
+      "image": "snapshot-8-compass.jpg",
+      "ru": {
+        "title": "Снапшот 8 · Компас, огонь и управление",
+        "markdown": "Компас можно сделать из четырёх железных слитков и красной пыли. В Верхнем мире он показывает на точку появления мира, а в Аду и Краю стрелка вращается.\n\n- Огонь от первого лица стал выше и быстрее. Смерть сразу запускает короткое падение камеры с наклоном вправо. В обоих видах от третьего лица голова мягко догоняет поворот камеры.\n- Колесо мыши прокручивает подсказки команд под указателем. Список открывается поверх чата, история остаётся на месте. Esc на экране открытия мира для сети возвращает в паузу.\n- `/tp` и `/teleport` принимают имена игроков, селекторы и координаты. Команды требуют читы в одиночной игре или права оператора на сервере.\n- F2 считывает кадр через GPU-буфер, а PNG записывается в фоне. Перестройка изменённого блока получает приоритет перед фоновой геометрией.\n- В творческом режиме кровати стоят рядом по цветам, командные предметы скрыты, у поиска и инвентаря новые значки. Нижние вкладки выровнены.\n- Ведро заменяет траву или тонкий снег в той же клетке. Частицы замены появляются снаружи нового блока. Для пыли от приземления теперь нужно упасть выше, а частиц при сильном ударе больше.\n- Лава быстрее растекается, особенно в Аду. Текстура жидкости на низких поверхностях сохраняет масштаб. Обновлены текстуры лавы, песка и снега, а в обычной графике положение небесного свечения привязано к солнцу.\n- Мобы плавнее поворачиваются и стараются выбираться на берег. Эндермены получают урон в воде и ищут сухую точку для прыжка. Пауки первыми нападают в темноте. Крипер продолжает отсчёт при отступлении игрока на небольшое расстояние, а броня и сопротивление снижают урон от взрыва."
+      },
+      "en": {
+        "title": "Snapshot 8 · Compass, fire and controls",
+        "markdown": "Craft a compass from four iron ingots and redstone dust. It points to world spawn in the Overworld and spins in the Nether and the End.\n\n- First-person flames reach higher and animate faster. Death starts a short camera drop and rightward tilt. The player’s head follows camera turns smoothly in both third-person views.\n- Scroll command suggestions while the pointer is over the list. Suggestions overlay chat history. Escape returns from Open to LAN to the pause menu.\n- `/tp` and `/teleport` accept player names, selectors and coordinates. They require cheats in single-player or operator permissions on a server.\n- F2 uses GPU readback and saves PNGs in the background. Modified block geometry has priority over background mesh work.\n- Creative beds are grouped by colour, command-only entries are hidden, and the Search and Inventory tabs have new icons. Bottom tab icons align with their frames.\n- Buckets replace grass or thin snow in the same cell. Replacement debris appears outside the new block. Landing dust now requires a higher drop, and hard landings produce more particles.\n- Lava flows faster, especially in the Nether. Fluid side textures keep their scale at low levels. Lava, sand and snow have brighter textures. The classic sky glow follows the sun.\n- Mobs turn more smoothly and try to climb out of water. Endermen take water damage and seek dry teleport destinations. Spiders attack first in darkness. A creeper can finish its fuse as the player backs away, and armour and Resistance reduce the blast damage."
+      },
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T13:40:46Z"
+    },
+    {
       "id": "launcher-2026-11-8",
       "category": "launcher",
       "date": "2026-11-29",
