@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "id": "snapshot-8-fire-and-survival",
+      "category": "game",
+      "image": "snapshot-8-fire-and-survival.jpg",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T06:38:33Z",
+      "ru": {
+        "title": "Снапшот 8 · Огонь, жидкости и выживание",
+        "markdown": "Когда игрок горит, пламя от первого лица закрывает нижнюю часть экрана сплошным неподвижным слоем. Прицел остаётся виден.\n\n- Уровень воды и лавы теперь учитывается при движении, дыхании и отображении подводного тумана. Мелкий поток лавы обжигает при контакте.\n- На двойной или уже залитой плите ведро ищет место рядом. Пролитая в поток вода образует источник. Если жидкости некуда вылиться, полное ведро сохраняется.\n- Падение в пустоту записывается в статистику смертей и сбрасывает поглощение."
+      },
+      "en": {
+        "title": "Snapshot 8 · Fire, fluids and survival",
+        "markdown": "When the player burns, a single, stationary layer of flames fills the lower part of the first-person view. The crosshair stays visible.\n\n- Movement, breathing and underwater fog now account for the surface level of water and lava. Shallow lava burns on contact.\n- Using a bucket on a double or already waterlogged slab places the liquid alongside it when there is room. Pouring water into a flow creates a source. The bucket stays full if the liquid cannot be placed.\n- Falling into the void counts in death statistics and clears absorption."
+      }
+    },
+    {
       "id": "snapshot-8-compass-and-gameplay",
       "category": "game",
       "image": "snapshot-8-compass.jpg",
