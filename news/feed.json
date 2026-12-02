@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "id": "snapshot-8-fire-creepers-and-lan",
+      "category": "game",
+      "image": "snapshot-8-fire-creepers-and-lan.jpg",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T11:35:17Z",
+      "ru": {
+        "title": "Снапшот 8 · Огонь, криперы и сетевая игра",
+        "markdown": "Пламя от первого лица снова движется. Оно остаётся сплошным, ненадолго опускается и быстро разгорается.\n\n- При резкой смене курса наземные мобы сначала разворачиваются, затем делают шаг. При погоне и бегстве они реагируют быстрее. В обоих видах от третьего лица голова игрока быстрее догоняет камеру, а корпус поворачивается следом.\n- Крипер гасит запал, если вовремя увеличить дистанцию или уйти из его поля зрения. Взрывы в воде сохраняют эффект, но щадят постройки, игроков и мобов.\n- В сетевой игре правый клик передаёт направление взгляда и выбранный предмет сразу. Удар в воздух не меняет состояние инвентаря. При передаче чанков сервер ограничивает очередь, а запись автоматического сохранения мира идёт в фоне."
+      },
+      "en": {
+        "title": "Snapshot 8 · Fire, creepers, and multiplayer",
+        "markdown": "First-person flames are animated again. They remain connected, dip briefly, and flare back up.\n\n- Ground mobs turn before stepping in a sharply different direction. They turn faster when chasing or fleeing. In both third-person views, the player’s head catches up to the camera faster and the body follows.\n- A creeper’s fuse winds down when you get far enough away or break line of sight. Underwater blasts keep their visual effect and leave blocks, players, and mobs unharmed.\n- In multiplayer, a right-click sends your aim and selected item immediately. Swinging at empty air leaves the inventory state alone. The server limits its chunk queue and writes world autosaves in the background."
+      }
+    },
+    {
       "id": "snapshot-8-fire-and-survival",
       "category": "game",
       "image": "snapshot-8-fire-and-survival.jpg",
